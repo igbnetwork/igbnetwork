@@ -124,17 +124,15 @@ Diseñamos y construimos ecosistemas web, agentes de IA, automatización de proc
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" />
 
+<!--
 ### 🎬 Nuestros bots en acción
 
 <div align="center">
-
-<!-- 🔧 PENDIENTE: reemplazar esta línea con tu GIF/video real cuando lo tengas.
-     Formato recomendado: grabación de pantalla del dashboard o del bot de Telegram, exportada como .gif, subida a este mismo repo (ej. /assets/demo.gif) -->
-<i>🎥 Demo en video próximamente — aquí va el GIF del backoffice o del bot de trading en vivo.</i>
-
+🎥 Demo en video próximamente — aquí va el GIF del backoffice o del bot de trading en vivo.
 </div>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" />
+-->
 
 ### 📈 Actividad en GitHub
 
