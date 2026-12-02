@@ -12,6 +12,7 @@
 [![Location](https://img.shields.io/badge/📍_QUERÉTARO-MÉXICO-06B6D4?style=for-the-badge&labelColor=0D1117)]()
 [![Repos](https://img.shields.io/badge/📦_REPOSITORIOS-9-F59E0B?style=for-the-badge&labelColor=0D1117)]()
 [![Commits](https://img.shields.io/badge/🔥_COMMITS-1%2C500%2B-EF4444?style=for-the-badge&labelColor=0D1117)]()
+[![Profile Views](https://komarev.com/ghpvc/?username=igbnetwork&color=7C3AED&style=for-the-badge&label=PROFILE+VIEWS)]()
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" />
 
@@ -33,24 +34,26 @@ Diseñamos y construimos ecosistemas web, agentes de IA, automatización de proc
 
 ### 🛠️ Stack tecnológico
 
+<table width="100%">
+<tr>
+<td align="center" width="180"><b>Lenguajes</b></td>
+<td><img src="https://skillicons.dev/icons?i=ts,js,python&theme=dark" /></td>
+</tr>
+<tr>
+<td align="center"><b>Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?i=angular,react,astro,vite,tailwind,threejs&theme=dark" /></td>
+</tr>
+<tr>
+<td align="center"><b>Backend y datos</b></td>
+<td><img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,sqlite&theme=dark" /></td>
+</tr>
+<tr>
+<td align="center"><b>IA e infraestructura</b></td>
+<td><img src="https://skillicons.dev/icons?i=aws,cloudflare,docker,vercel,githubactions,wordpress&theme=dark" /></td>
+</tr>
+</table>
+
 <div align="center">
-
-**Lenguajes**
-<br/>
-<img src="https://skillicons.dev/icons?i=ts,js,python&theme=dark" />
-
-**Frontend**
-<br/>
-<img src="https://skillicons.dev/icons?i=angular,react,astro,vite,tailwind,threejs&theme=dark" />
-
-**Backend y datos**
-<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,sqlite&theme=dark" />
-
-**IA, automatización e infraestructura**
-<br/>
-<img src="https://skillicons.dev/icons?i=aws,cloudflare,docker,vercel,githubactions,wordpress&theme=dark" />
-
 <br/>
 
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
@@ -121,6 +124,18 @@ Diseñamos y construimos ecosistemas web, agentes de IA, automatización de proc
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" />
 
+### 🎬 Nuestros bots en acción
+
+<div align="center">
+
+<!-- 🔧 PENDIENTE: reemplazar esta línea con tu GIF/video real cuando lo tengas.
+     Formato recomendado: grabación de pantalla del dashboard o del bot de Telegram, exportada como .gif, subida a este mismo repo (ej. /assets/demo.gif) -->
+<i>🎥 Demo en video próximamente — aquí va el GIF del backoffice o del bot de trading en vivo.</i>
+
+</div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" />
+
 ### 📈 Actividad en GitHub
 
 <div align="center">
@@ -128,13 +143,19 @@ Diseñamos y construimos ecosistemas web, agentes de IA, automatización de proc
 ![GitHub Stats](https://github-readme-stats-five-beta-45.vercel.app/api?username=igbnetwork&show_icons=true&theme=synthwave&hide_border=true&count_private=true&bg_color=0D1117)
 ![Streak](https://github-readme-streak-stats-fork-one.vercel.app/?user=igbnetwork&theme=synthwave&hide_border=true&background=0D1117)
 
+![Trophies](https://github-profile-trophy.vercel.app/?username=igbnetwork&theme=radical&no-frame=true&row=1&column=7)
+
 </div>
 
 <div align="center">
 
 ### 💼 ¿Quieres trabajar con nosotros?
 
-**[igb.network](https://igb.network)** · Querétaro, México 🇲🇽
+[![Website](https://img.shields.io/badge/🌐_Visitar_sitio-igb.network-7C3AED?style=for-the-badge&labelColor=0D1117)](https://igb.network)
+[![WhatsApp](https://img.shields.io/badge/💬_WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/524461414707)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/igb-network-764a3a23b/)
+
+Querétaro, México 🇲🇽
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:7C3AED&height=150&section=footer" />
 
