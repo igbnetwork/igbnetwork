@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:06B6D4&height=220&section=header&text=IGB%20NETWORK&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Fondo%20de%20inversión%20%26%20consultoría%20tecnológica&descAlignY=55&descSize=20" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:06B6D4&height=220&section=header&text=IGB%20NETWORK&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Fondo%20de%20inversión%20y%20consultoría%20tecnológica&descAlignY=55&descSize=20" />
 
 <br/>
 
