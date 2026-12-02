@@ -126,7 +126,7 @@ Diseñamos y construimos ecosistemas web, agentes de IA, automatización de proc
 <div align="center">
 
 ![GitHub Stats](https://github-readme-stats-five-beta-45.vercel.app/api?username=igbnetwork&show_icons=true&theme=synthwave&hide_border=true&count_private=true&bg_color=0D1117)
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=igbnetwork&theme=synthwave&hide_border=true&background=0D1117)
+![Streak](https://github-readme-streak-stats-fork-one.vercel.app/?user=igbnetwork&theme=synthwave&hide_border=true&background=0D1117)
 
 </div>
 
