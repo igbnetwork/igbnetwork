@@ -45,7 +45,7 @@ Diseñamos y construimos ecosistemas web, agentes de IA, automatización de proc
 
 **Backend y datos**
 <br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastify,mongodb,postgres,sqlite&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,sqlite&theme=dark" />
 
 **IA, automatización e infraestructura**
 <br/>
